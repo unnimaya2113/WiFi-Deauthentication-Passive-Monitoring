@@ -1,0 +1,11 @@
+WI-FI DEAUTHENTICATION MONITORING REPORT
+=============================================
+Monitoring method: Passive ESP32-S3 monitoring
+Total recorded deauthentication frames: 0
+
+RESULT: No matching deauthentication frames were
+recorded during this capture.
+
+This does not prove that no attack occurred.
+The device monitors one channel at a time, and
+some frames may not be visible to the receiver.
